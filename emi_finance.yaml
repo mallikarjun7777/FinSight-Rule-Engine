@@ -1,0 +1,72 @@
+category: EMI
+subcategory: Loan EMI
+priority: 1
+txn_type: DEBIT
+keywords:
+  - emi
+  - loan emi
+  - home loan
+  - auto loan
+  - car loan
+  - personal loan
+  - education loan
+  - emi payment
+  - loan repayment
+  - nach debit
+  - auto debit emi
+patterns:
+  - "EMI\\s*\\d+"
+  - "\\w+LOAN\\w*"
+  - "NACH\\s*DR"
+---
+category: EMI
+subcategory: Credit Card Payment
+priority: 1
+txn_type: DEBIT
+keywords:
+  - credit card payment
+  - cc payment
+  - card payment
+  - credit card bill
+patterns:
+  - "CC\\s*PAYMENT"
+  - "CREDIT\\s*CARD\\s*BILL"
+---
+category: Investment
+subcategory: Mutual Fund & SIP
+priority: 2
+txn_type: DEBIT
+keywords:
+  - mutual fund
+  - mf
+  - sip
+  - zerodha
+  - groww
+  - kuvera
+  - coin
+  - paytm money
+  - nse
+  - bse
+  - demat
+  - smallcase
+patterns:
+  - "SIP\\s*\\w+"
+  - "MF\\s*\\w+"
+---
+category: Investment
+subcategory: Insurance
+priority: 2
+txn_type: DEBIT
+keywords:
+  - lic
+  - insurance premium
+  - life insurance
+  - health insurance
+  - term plan
+  - hdfc life
+  - icici prudential
+  - sbi life
+  - bajaj allianz
+  - star health
+  - niva bupa
+patterns: []

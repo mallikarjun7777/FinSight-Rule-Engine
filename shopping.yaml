@@ -1,0 +1,44 @@
+category: Shopping
+subcategory: E-Commerce
+priority: 3
+txn_type: DEBIT
+keywords:
+  - amazon
+  - amzn
+  - flipkart
+  - myntra
+  - ajio
+  - nykaa
+  - meesho
+  - snapdeal
+  - tatacliq
+  - shopsy
+  - limeroad
+  - jabong
+patterns:
+  - "AMZN\\s*MKTP"
+  - "FLIPKART\\w*"
+---
+category: Shopping
+subcategory: Retail
+priority: 3
+txn_type: DEBIT
+keywords:
+  - reliance digital
+  - croma
+  - vijay sales
+  - poorvika
+  - sangeetha
+  - lifestyle
+  - shoppers stop
+  - pantaloons
+  - westside
+  - max fashion
+  - zara
+  - h&m
+  - uniqlo
+  - decathlon
+  - nike
+  - adidas
+  - puma
+patterns: []

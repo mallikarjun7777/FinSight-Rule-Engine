@@ -1,0 +1,84 @@
+category: ATM Withdrawal
+subcategory: Cash Withdrawal
+priority: 2
+txn_type: DEBIT
+keywords:
+  - atm
+  - atw
+  - cash withdrawal
+  - atm wd
+  - cash at atm
+  - cash deposit machine
+patterns:
+  - "ATM\\s*\\d{4,}"
+  - "ATW/\\d+"
+  - "CASH\\s*WD"
+  - "CDM\\s*\\d+"
+---
+category: Transfer
+subcategory: UPI Transfer
+priority: 4
+txn_type: BOTH
+keywords:
+  - upi
+  - upiar
+  - upiab
+  - upi/dr
+  - upi/cr
+  - upi-
+  - phonepe
+  - gpay
+  - google pay
+  - paytm
+  - bhim
+  - by transfer-upi
+  - to transfer-upi
+  - payment from phone
+  - payment from upi
+patterns:
+  - "UPI[AB]?[/\\-]\\w+"
+  - "UPI[AB]?/\\d+"
+  - "UPIAR/\\d+"
+  - "UPIAB/\\d+"
+  - "UPI-[A-Z]"
+  - "PHONEPE\\w*"
+  - "PAYTM\\w*"
+---
+category: Transfer
+subcategory: NEFT/IMPS/RTGS
+priority: 4
+txn_type: BOTH
+keywords:
+  - neft
+  - imps
+  - rtgs
+  - fund transfer
+  - online transfer
+  - neftinw
+  - neftoutw
+  - by transfer
+  - to transfer
+  - ib:
+  - mb received
+  - mb:
+patterns:
+  - "NEFT[A-Z]*[/\\-]\\w+"
+  - "IMPS[/\\-]\\w+"
+  - "RTGS[/\\-]\\w+"
+  - "NEFTINW-\\d+"
+  - "NEFTOUTW-\\d+"
+---
+category: Transfer
+subcategory: Internal Transfer
+priority: 5
+txn_type: BOTH
+keywords:
+  - self transfer
+  - own account
+  - transfer to
+  - transfer from
+  - sweep in
+  - sweep out
+  - trf to
+  - trf from
+patterns: []

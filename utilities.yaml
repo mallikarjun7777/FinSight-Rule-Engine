@@ -1,0 +1,74 @@
+category: Utilities
+subcategory: Electricity
+priority: 3
+txn_type: DEBIT
+keywords:
+  - bescom
+  - msedcl
+  - tata power
+  - adani electricity
+  - bses
+  - tneb
+  - kseb
+  - electricity bill
+  - power bill
+  - wbsedcl
+  - cesc
+  - jvvnl
+patterns: []
+---
+category: Utilities
+subcategory: Mobile & Internet
+priority: 3
+txn_type: DEBIT
+keywords:
+  - airtel
+  - jio
+  - bsnl
+  - vodafone
+  - vi mobile
+  - recharge
+  - mobile bill
+  - broadband
+  - internet bill
+  - act fibernet
+  - hathway
+  - tikona
+patterns:
+  - "AIRTEL\\w*"
+  - "JIO\\w*"
+---
+category: Utilities
+subcategory: Water & Gas
+priority: 3
+txn_type: DEBIT
+keywords:
+  - water bill
+  - water tax
+  - piped gas
+  - indraprastha gas
+  - mahanagar gas
+  - adani gas
+  - gujarat gas
+  - igl
+  - mgl
+patterns: []
+---
+category: Utilities
+subcategory: OTT & Subscriptions
+priority: 4
+txn_type: DEBIT
+keywords:
+  - netflix
+  - amazon prime
+  - hotstar
+  - disney
+  - zee5
+  - sonyliv
+  - spotify
+  - youtube premium
+  - apple
+  - microsoft
+  - adobe
+  - subscription
+patterns: []

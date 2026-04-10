@@ -1,0 +1,42 @@
+category: Salary
+subcategory: Salary Credit
+priority: 1
+txn_type: CREDIT
+keywords:
+  - salary
+  - sal cr
+  - payroll
+  - sal/
+  - monthly salary
+  - wages
+patterns:
+  - "SALARY\\s+\\w+"
+  - "SAL/\\d+"
+  - "PAYROLL\\w*"
+---
+category: Income
+subcategory: Freelance & Other Income
+priority: 2
+txn_type: CREDIT
+keywords:
+  - payment received
+  - invoice payment
+  - consulting
+  - freelance
+  - honorarium
+patterns: []
+---
+category: Income
+subcategory: Interest
+priority: 2
+txn_type: CREDIT
+keywords:
+  - interest credit
+  - int cr
+  - interest earned
+  - savings interest
+  - fd interest
+  - rd interest
+patterns:
+  - "INT\\s*CR"
+  - "INTEREST\\s*CREDIT"

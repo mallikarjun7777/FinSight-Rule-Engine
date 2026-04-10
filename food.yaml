@@ -1,0 +1,77 @@
+category: Food
+subcategory: Food Delivery
+priority: 3
+txn_type: DEBIT
+keywords:
+  - swiggy
+  - zomato
+  - dominos
+  - domino
+  - pizza hut
+  - mcdonald
+  - kfc
+  - burger king
+  - subway
+  - dunkin
+  - barbeque nation
+  - box8
+  - freshmenu
+  - faasos
+  - behrouz
+  - oven story
+  - lunchbox
+  - zomato payment
+  - zomato order
+  - swiggy order
+patterns:
+  - "SWIGGY\\w*"
+  - "ZOMATO\\w*"
+  - "ZOMATO-ORDER"
+  - "SWIGGY-ORDER"
+---
+category: Food
+subcategory: Restaurant & Cafe
+priority: 3
+txn_type: DEBIT
+keywords:
+  - restaurant
+  - cafe
+  - coffee
+  - bistro
+  - dhaba
+  - canteen
+  - bakery
+  - sweet shop
+  - mithai
+  - haldiram
+  - bikanervala
+  - naturals ice cream
+  - baskin robbins
+  - starbucks
+  - costa coffee
+  - ccd
+  - barista
+  - hotel restaurant
+patterns: []
+---
+category: Food
+subcategory: Grocery
+priority: 3
+txn_type: DEBIT
+keywords:
+  - bigbasket
+  - blinkit
+  - grofers
+  - zepto
+  - jiomart
+  - dmart
+  - reliance fresh
+  - more supermarket
+  - spencer
+  - nature basket
+  - supermarket
+  - grocery
+  - kirana
+patterns:
+  - "BIGBASKET\\w*"
+  - "BLINKIT\\w*"

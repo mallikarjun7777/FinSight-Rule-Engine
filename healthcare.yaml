@@ -1,0 +1,36 @@
+category: Healthcare
+subcategory: Hospital & Clinic
+priority: 3
+txn_type: DEBIT
+keywords:
+  - hospital
+  - clinic
+  - doctor
+  - medical
+  - nursing home
+  - diagnostic
+  - pathology
+  - apollo hospital
+  - fortis
+  - max hospital
+  - manipal
+  - aiims
+  - narayana
+patterns: []
+---
+category: Healthcare
+subcategory: Pharmacy
+priority: 3
+txn_type: DEBIT
+keywords:
+  - pharmacy
+  - medplus
+  - apollo pharmacy
+  - 1mg
+  - netmeds
+  - pharmeasy
+  - tata 1mg
+  - medicine
+  - chemist
+  - drug store
+patterns: []

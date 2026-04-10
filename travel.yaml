@@ -1,0 +1,66 @@
+category: Travel
+subcategory: Rail & Bus
+priority: 3
+txn_type: DEBIT
+keywords:
+  - irctc
+  - redbus
+  - abhibus
+  - railway
+  - train ticket
+patterns:
+  - "IRCTC\\w*"
+  - "REDBUS\\w*"
+---
+category: Travel
+subcategory: Flight
+priority: 3
+txn_type: DEBIT
+keywords:
+  - indigo
+  - spicejet
+  - air india
+  - vistara
+  - goair
+  - akasa
+  - makemytrip
+  - cleartrip
+  - yatra
+  - easemytrip
+  - airline
+  - airways
+patterns:
+  - "INDIGO\\w*"
+  - "SPICEJET\\w*"
+---
+category: Travel
+subcategory: Cab & Auto
+priority: 3
+txn_type: DEBIT
+keywords:
+  - ola
+  - uber
+  - rapido
+  - meru
+  - taxi
+  - cab
+patterns:
+  - "OLA\\*\\w+"
+  - "UBER\\*\\w+"
+---
+category: Travel
+subcategory: Fuel
+priority: 3
+txn_type: DEBIT
+keywords:
+  - petrol
+  - diesel
+  - fuel
+  - hp petrol
+  - indian oil
+  - bharat petroleum
+  - iocl
+  - hpcl
+  - bpcl
+  - reliance petrol
+patterns: []
